@@ -1,0 +1,10 @@
+package {
+    name = "kv_cas"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "kv_cas.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
